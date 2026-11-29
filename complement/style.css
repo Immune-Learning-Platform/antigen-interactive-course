@@ -5,3 +5,47 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 #menu{white-space:nowrap;flex-shrink:0}
+/* Three-dimensional laboratories share the course's existing palette and typography. */
+.three-lab{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:20px 0 0;color:var(--text)}
+.three-tabs{display:flex;gap:8px;flex-wrap:wrap;padding:14px 16px;background:var(--mint-50);border-bottom:1px solid var(--line)}
+.three-tabs button{font-size:14px;padding:8px 12px;background:white;flex:1;min-width:130px}
+.three-tabs button[aria-pressed=true]{background:var(--brand-700);border-color:var(--brand-700);color:#fff}
+.three-heading{display:flex;gap:12px;justify-content:space-between;align-items:center;padding:12px 18px}
+.three-badge{font-size:13px;color:var(--brand-700);background:var(--mint-100);border-radius:20px;padding:2px 10px;white-space:nowrap}
+.three-layout{display:grid;grid-template-columns:minmax(0,1fr) 285px;gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.three-view-column{min-width:0}.three-stage{position:relative;height:440px;background:#082824;overflow:hidden;touch-action:pan-y}
+.three-stage canvas{display:block;width:100%;height:100%;touch-action:none}
+.three-stage-hint{position:absolute;left:14px;bottom:10px;color:#d0e4db;pointer-events:none;font-size:13px;background:#082824bb;padding:2px 8px;border-radius:5px}
+.three-label{position:absolute;background:#edf6efed;color:#0b3b33;border-color:#8fc9ae;border-radius:20px;padding:4px 10px;font-size:14px;max-width:calc(100% - 16px);white-space:nowrap;box-shadow:0 3px 12px #0002}
+.three-label[hidden],.three-fallback[hidden]{display:none!important}
+.three-toolbar{display:flex;gap:7px;flex-wrap:wrap;padding:12px;background:#f1f6f3}
+.three-toolbar button{font-size:14px;padding:6px 10px}
+.three-toolbar button[aria-pressed=true]{background:var(--brand-700);color:white}
+.three-panel{padding:18px;background:#fbfcfb;border-left:1px solid var(--line);min-width:0}
+.three-panel .three-summary{font-size:14px;color:var(--muted);margin-bottom:14px;line-height:1.65}
+.three-parts{display:flex;gap:7px;flex-wrap:wrap;align-content:start}
+.three-parts button{display:flex;align-items:center;gap:6px;padding:6px 9px;font-size:14px;line-height:1.6}
+.three-parts button span{width:10px;height:10px;display:inline-block;border-radius:50%;flex-shrink:0}
+.three-parts button[aria-pressed=true]{border-color:var(--brand-600);background:var(--mint-100);box-shadow:0 0 0 1px var(--brand-600)}
+.three-detail{padding:16px 0 0;font-size:15px;line-height:1.75}.three-detail h3{font-size:17px;margin:0 0 9px;color:var(--brand-800)}
+.three-step-controls{padding:16px 18px}.three-step-caption{display:flex;justify-content:space-between;gap:12px;font-size:14px;color:var(--brand-700);margin-bottom:10px}
+.three-steps{display:flex;gap:7px;flex-wrap:wrap}.three-steps button{font-size:14px;padding:7px 10px;flex:1;min-width:130px;text-align:left}
+.three-steps button[aria-pressed=true]{background:var(--mint-100);border-color:var(--brand-500);color:var(--brand-800);font-weight:700}
+.three-playbar{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.three-playbar button{padding:6px 12px;font-size:14px}
+.three-step-note{font-size:14px;color:var(--brand-800);margin-top:10px}
+.three-basis,.three-disclaimer{padding:0 18px!important;background:transparent!important;font-size:13px!important;line-height:1.65;color:var(--muted);margin:0!important}
+.three-disclaimer{padding-top:7px!important;padding-bottom:16px!important}
+.three-fallback{position:absolute;inset:0;background:#eef7f1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;color:var(--brand-800)}
+.three-fallback svg{width:100%;max-height:250px}.three-fallback p{font-size:15px;line-height:1.75;padding:8px!important;background:transparent!important}
+.hero-art--three{overflow:visible}.hero-art--three .three-lab{margin:0;border:0;border-radius:20px;overflow:hidden}
+.hero-art--three>p{border-radius:0 0 20px 20px}
+.three-lab--compact .three-layout{grid-template-columns:1fr}.three-lab--compact .three-stage{height:330px}
+.three-lab--compact .three-tabs{padding:11px;gap:5px}.three-lab--compact .three-tabs button{font-size:13px;padding:7px;min-width:95px}
+.three-lab--compact .three-panel{border-left:0;border-top:1px solid var(--line);padding:12px 16px}
+.three-lab--compact .three-summary{display:none}.three-lab--compact .three-detail{padding-top:10px;font-size:14px}
+.three-lab--compact .three-detail h3{font-size:15px;display:inline;margin-right:8px}.three-lab--compact .three-detail p{display:inline;padding:0!important;font-size:14px;background:transparent}
+.three-lab--compact .three-step-controls{padding:12px 16px}.three-lab--compact .three-steps button{min-width:90px;font-size:13px;padding:6px 7px}
+.hero-inner:has(.three-lab){align-items:start}.hero-inner:has(.three-lab)>div:first-child{padding-top:38px}
+@media(max-width:1050px){.three-layout{grid-template-columns:minmax(0,1fr) 250px}}
+@media(max-width:760px){.three-layout{grid-template-columns:1fr}.three-panel{border-left:0;border-top:1px solid var(--line)}.three-stage,.three-lab--compact .three-stage{height:340px}.three-tabs{padding:10px;gap:6px}.three-tabs button{font-size:14px;min-width:110px}.three-steps button{min-width:115px}.three-heading{padding:12px}.three-heading strong{font-size:15px}.three-badge{font-size:12px}.three-panel{padding:15px}.three-stage-hint{font-size:12px;left:8px}.hero-inner:has(.three-lab)>div:first-child{padding-top:0}.hero-art--three .three-lab--compact .three-tabs button{min-width:110px}.three-lab--compact .three-steps button{min-width:120px}.three-lab--compact .three-stage{height:320px}}
+
