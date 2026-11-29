@@ -1,4 +1,4 @@
-import {labMarkup,mountLabs,disposeLabs} from './three-labs.js?v=20261129-3d1';
+import {labMarkup,mountLabs,disposeLabs} from './three-labs.js?v=20261129-3d2';
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
 const URL='https://immune-learning-platform.github.io/antigen-interactive-course/complement/';
 const KEY='vet-complement-v1';
